@@ -16,18 +16,18 @@ metadata:
 spec: 
  containers: 
  - name: nginx-pocho 
-  image: nginx:latext 
-  resources: 
+   image: nginx:latext 
+   resources: 
     requests: 
       memory: "256Mi" 
-      cpu: "500" 
-    limits: 
-      memory: "128Mi" 
       cpu: "500m" 
-  volumeMounts: 
-  - name: persistent_storage 
-    mountPath: /usr/share/nginx/html 
-  volumes: 
-  - name: persistent-storage 
-    persistentVolumeClaim: 
+    limits: 
+      memory: "256Mi" 
+      cpu: "500m" 
+   volumeMounts: 
+   - name: persistent_storage 
+     mountPath: /usr/share/nginx/html 
+   volumes: 
+   - name: persistent-storage 
+     persistentVolumeClaim: 
       claimName: pvc_nginx-pocho 
