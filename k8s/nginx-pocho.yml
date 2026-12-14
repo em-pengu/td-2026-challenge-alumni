@@ -31,3 +31,4 @@ spec:
     - name: persistent-storage
       persistentVolumeClaim:
         claimName: pvc-nginx-pocho
+        
